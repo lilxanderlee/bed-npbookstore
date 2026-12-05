@@ -24,6 +24,7 @@ app.put('/books/:isbn/copies/:copyNo', bookCopyController.updateRate);
 app.delete('/books/:isbn/copies/:copyNo', bookCopyController.deleteCopy);
 app.put('/books/:isbn/copies/:copyNo/rent', bookCopyController.rentCopy);
 app.put('/books/:isbn/copies/:copyNo/return', bookCopyController.returnCopy);
+app.post('/books/:isbn/copies', bookCopyController.createCopy);
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
